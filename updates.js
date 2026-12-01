@@ -18,14 +18,19 @@ const UPDATES = [
     date: "2026-12-01",
     items: [
       {
-        tag: "interface",
-        pt: ["Resultado com os números certos", "A tela de resultado mostra o mesmo nível, abates e XP do HUD, contando também o que acontece no último segundo da partida."],
-        en: ["Results with the right numbers", "The results screen shows the same level, kills and XP as the HUD, including what happens in the last second of the run."],
+        tag: "progress",
+        pt: ["Jogue em dupla pela rede", "Na página Jogar em dupla, um cria a partida e o outro entra pelo endereço, cada um no seu computador e com um personagem diferente. A experiência é da dupla, cada um escolhe as próprias melhorias, o ouro é um caixa só e as moedas vão inteiras para cada um. Quem cai pode ser levantado pelo parceiro, e a fuga espera todos de pé."],
+        en: ["Play as an online duo", "On the Play as a duo page, one player creates the match and the other joins with the address, each on their own computer and with a different character. Experience is shared, each picks their own upgrades, gold goes into one shared purse and each player gets all the coins. A downed player can be revived by the partner, and the escape waits for everyone standing."],
       },
       {
         tag: "interface",
         pt: ["Pronto para o controle e o Steam Deck", "No controle, A confirma e B volta em todos os menus. Quando o controle está em uso, os avisos e o rodapé das escolhas mostram os botões dele, como [X] NEGOCIAR, e voltam para as teclas ao usar o teclado."],
         en: ["Ready for controllers and the Steam Deck", "On a controller, A confirms and B goes back in every menu. While the controller is in use, prompts and the choice footer show its buttons, like [X] TRADE, and switch back to keys when you use the keyboard."],
+      },
+      {
+        tag: "interface",
+        pt: ["Resultado com os números certos", "A tela de resultado mostra o mesmo nível, abates e XP do HUD, contando também o que acontece no último segundo da partida."],
+        en: ["Results with the right numbers", "The results screen shows the same level, kills and XP as the HUD, including what happens in the last second of the run."],
       },
     ],
   },
