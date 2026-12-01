@@ -15,6 +15,21 @@ const UPDATE_TAGS = {
 
 const UPDATES = [
   {
+    date: "2026-12-01",
+    items: [
+      {
+        tag: "interface",
+        pt: ["Resultado com os números certos", "A tela de resultado mostra o mesmo nível, abates e XP do HUD, contando também o que acontece no último segundo da partida."],
+        en: ["Results with the right numbers", "The results screen shows the same level, kills and XP as the HUD, including what happens in the last second of the run."],
+      },
+      {
+        tag: "interface",
+        pt: ["Pronto para o controle e o Steam Deck", "No controle, A confirma e B volta em todos os menus. Quando o controle está em uso, os avisos e o rodapé das escolhas mostram os botões dele, como [X] NEGOCIAR, e voltam para as teclas ao usar o teclado."],
+        en: ["Ready for controllers and the Steam Deck", "On a controller, A confirms and B goes back in every menu. While the controller is in use, prompts and the choice footer show its buttons, like [X] TRADE, and switch back to keys when you use the keyboard."],
+      },
+    ],
+  },
+  {
     date: "2026-11-19",
     items: [
       {
