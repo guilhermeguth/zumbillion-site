@@ -15,6 +15,16 @@ const UPDATE_TAGS = {
 
 const UPDATES = [
   {
+    date: "2026-12-02",
+    items: [
+      {
+        tag: "progress",
+        pt: ["Dupla pela Steam, com convite", "Jogar em dupla agora é pela Steam: convide um amigo da sua lista, ou deixe que ele entre pelo seu perfil (Entrar no jogo). A conexão vai pela rede da Steam, sem digitar endereço nem abrir portas no roteador."],
+        en: ["Duo on Steam, by invite", "Playing as a duo now goes through Steam: invite a friend from your list, or let them join from your profile (Join Game). The connection runs over the Steam network, with no address to type and no router ports to open."],
+      },
+    ],
+  },
+  {
     date: "2026-12-01",
     items: [
       {
